@@ -1,0 +1,7 @@
+conda activate t5
+python ../../src/src_t5/main.py --datasets ML100K --distributed 1 --gpu 4,5 --tasks sequential,straightforward --item_indexing collaborative --epochs 10 --batch_size 128 --master_port 1994 --prompt_file ../../prompt.txt --sample_prompt 1 --eval_batch_size 20 --dist_sampler 0 --max_his 20  --sample_num 3,3 --train 0 --test_prompt seen:0 --lr 1e-3 --test_before_train 0 --test_epoch 0 --collaborative_token_size 100 --collaborative_cluster 10 --test_filtered 0 --model_name ML100K_collaborative.pt
+
+python ../../src/src_t5/main.py --datasets ML100K --distributed 1 --gpu 4,5 --tasks sequential,straightforward --item_indexing collaborative --epochs 10 --batch_size 128 --master_port 1994 --prompt_file ../../prompt.txt --sample_prompt 1 --eval_batch_size 20 --dist_sampler 0 --max_his 20  --sample_num 3,3 --train 0 --test_prompt unseen:0 --lr 1e-3 --test_before_train 0 --test_epoch 0 --collaborative_token_size 100 --collaborative_cluster 10 --test_filtered 0 --model_name ML100K_collaborative.pt
+
+# my command
+python src/src_t5/main.py --model_dir model --checkpoint_dir checkpoint --log_dir log --data_path data --prompt_file prompt.txt --datasets ML100K --distributed 0 --gpu 0 --tasks sequential,straightforward --item_indexing sequential --train 0 --load 1 --model_path model/ML100K/0_1_1_1_20_1994_ML100K_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt

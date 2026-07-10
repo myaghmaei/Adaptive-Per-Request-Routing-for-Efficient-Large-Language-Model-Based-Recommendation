@@ -1,0 +1,8 @@
+conda activate t5
+python ../../src/src_t5/main.py --datasets ML1M --distributed 1 --gpu 4,5,6,7 --tasks sequential,straightforward --item_indexing collaborative --epochs 10 --batch_size 128 --master_port 1991 --prompt_file ../../prompt.txt --sample_prompt 1 --eval_batch_size 1 --dist_sampler 0 --max_his 20  --sample_num 3,3 --train 0 --test_prompt seen:0 --lr 1e-3 --test_before_train 0 --test_epoch 0 --collaborative_token_size 100 --collaborative_cluster 20 --train 0 --model_name ML1M_collaborative.pt
+
+python ../../src/src_t5/main.py --datasets ML1M --distributed 1 --gpu 4,5,6,7 --tasks sequential,straightforward --item_indexing collaborative --epochs 10 --batch_size 128 --master_port 1991 --prompt_file ../../prompt.txt --sample_prompt 1 --eval_batch_size 1 --dist_sampler 0 --max_his 20  --sample_num 3,3 --train 0 --test_prompt unseen:0 --lr 1e-3 --test_before_train 0 --test_epoch 0 --collaborative_token_size 100 --collaborative_cluster 20 --train 0 --model_name ML1M_collaborative.pt
+
+# my command
+
+python src/src_t5/main.py --model_dir model --checkpoint_dir checkpoint --log_dir log --data_path data --prompt_file prompt.txt --datasets BookCrossing --distributed 0 --gpu 0 --tasks sequential --item_indexing sequential --load 1 --train 0 --model_path model/BookCrossing/1_1_1_1_20_1991_BookCrossing_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt --epochs 10 --batch_size 128 --master_port 1991 --sample_prompt 1 --eval_batch_size 1 --dist_sampler 0 --max_his 20 --sample_num 3 --test_prompt seen:0 --lr 1e-3
