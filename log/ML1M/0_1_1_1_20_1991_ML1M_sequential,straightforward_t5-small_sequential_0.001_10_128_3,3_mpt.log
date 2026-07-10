@@ -1,0 +1,94 @@
+2025-07-18 22:18:02,239 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/ML1M/0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential,straightforward', 'datasets': 'ML1M', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3,3', 'batch_size': 128, 'eval_batch_size': 20, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt', 'rank': 0}
+2025-07-18 22:18:02,625 - root - INFO - Generating data for ML1M dataset
+2025-07-18 22:18:02,625 - root - INFO - Get prompt template from prompt.txt
+2025-07-18 22:18:02,626 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-07-18 22:18:02,627 - root - INFO - Required info: ['target', 'dataset', 'history', 'user_id']
+2025-07-18 22:18:02,717 - root - INFO - Reindex data with sequential indexing method
+2025-07-18 22:18:03,146 - root - INFO - loading training data
+2025-07-18 22:18:07,551 - root - INFO - Getting prompt information
+2025-07-18 22:18:34,874 - root - INFO - Input: Here is the purchase history of ML1M user_1 : ML1M item item_1015 , item_1016 , item_1017 , item_1018 , item_1019 , item_1020 , item_1021 , item_1022 , item_1023 , item_1024 , item_1025 , item_1026 , item_1027 , item_1028 , item_1029 , item_1030 , item_1031 , item_1032 , item_1033 , item_1034 . I wonder what is the next recommended item for the user . , Output: ML1M item_1035 
+2025-07-18 22:18:35,634 - root - INFO - Use t5-small backbone model
+2025-07-18 22:18:46,792 - root - INFO - Random initialize number related tokens
+2025-07-18 22:18:48,507 - root - INFO - Load model from model/ML1M/0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-22 13:35:11,360 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/ML1M/0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential,straightforward', 'datasets': 'ML1M', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3,3', 'batch_size': 128, 'eval_batch_size': 20, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt', 'rank': 0}
+2025-07-22 13:35:11,814 - root - INFO - Generating data for ML1M dataset
+2025-07-22 13:35:11,814 - root - INFO - Get prompt template from prompt.txt
+2025-07-22 13:35:11,829 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-07-22 13:35:11,830 - root - INFO - Required info: ['user_id', 'target', 'dataset', 'history']
+2025-07-22 13:35:11,969 - root - INFO - Reindex data with sequential indexing method
+2025-07-22 13:35:12,285 - root - INFO - loading training data
+2025-07-22 13:35:18,397 - root - INFO - Getting prompt information
+2025-07-22 13:35:46,332 - root - INFO - Input: Here is the purchase history of ML1M user_1 : ML1M item item_1015 , item_1016 , item_1017 , item_1018 , item_1019 , item_1020 , item_1021 , item_1022 , item_1023 , item_1024 , item_1025 , item_1026 , item_1027 , item_1028 , item_1029 , item_1030 , item_1031 , item_1032 , item_1033 , item_1034 . I wonder what is the next recommended item for the user . , Output: ML1M item_1035 
+2025-07-22 13:35:46,588 - root - INFO - Use t5-small backbone model
+2025-07-22 13:35:51,820 - root - INFO - Random initialize number related tokens
+2025-07-22 13:35:53,766 - root - INFO - Load model from model/ML1M/0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-22 13:39:33,985 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential,straightforward', 'datasets': 'ML1M', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3,3', 'batch_size': 128, 'eval_batch_size': 20, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt', 'rank': 0}
+2025-07-22 13:39:34,345 - root - INFO - Generating data for ML1M dataset
+2025-07-22 13:39:34,345 - root - INFO - Get prompt template from prompt.txt
+2025-07-22 13:39:34,347 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-07-22 13:39:34,347 - root - INFO - Required info: ['user_id', 'history', 'target', 'dataset']
+2025-07-22 13:39:34,452 - root - INFO - Reindex data with sequential indexing method
+2025-07-22 13:39:34,814 - root - INFO - loading training data
+2025-07-22 13:39:40,412 - root - INFO - Getting prompt information
+2025-07-22 13:40:07,662 - root - INFO - Input: Here is the purchase history of ML1M user_1 : ML1M item item_1015 , item_1016 , item_1017 , item_1018 , item_1019 , item_1020 , item_1021 , item_1022 , item_1023 , item_1024 , item_1025 , item_1026 , item_1027 , item_1028 , item_1029 , item_1030 , item_1031 , item_1032 , item_1033 , item_1034 . I wonder what is the next recommended item for the user . , Output: ML1M item_1035 
+2025-07-22 13:40:07,916 - root - INFO - Use t5-small backbone model
+2025-07-22 13:40:20,962 - root - INFO - Random initialize number related tokens
+2025-07-22 13:40:23,496 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-22 13:40:25,457 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-22 13:40:26,069 - root - INFO - testing ML1M dataset on sequential task
+2025-07-22 13:48:16,761 - root - INFO - hit@5: 0.17102649006622517
+2025-07-22 13:48:16,761 - root - INFO - hit@10: 0.2551324503311258
+2025-07-22 13:48:16,761 - root - INFO - ndcg@5: 0.1143776977019561
+2025-07-22 13:48:16,761 - root - INFO - ndcg@10: 0.14145483274981746
+2025-07-22 13:48:16,761 - root - INFO - Average Inference Latency: 75.6879 ms per sample
+2025-07-22 13:48:16,762 - root - INFO - testing ML1M dataset on straightforward task
+2025-07-22 13:56:00,069 - root - INFO - hit@5: 0.009602649006622516
+2025-07-22 13:56:00,070 - root - INFO - hit@10: 0.02152317880794702
+2025-07-22 13:56:00,070 - root - INFO - ndcg@5: 0.006033923247516469
+2025-07-22 13:56:00,070 - root - INFO - ndcg@10: 0.009842200068759861
+2025-07-22 13:56:00,070 - root - INFO - Average Inference Latency: 74.7319 ms per sample
+2025-07-22 18:05:44,557 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential,straightforward', 'datasets': 'ML1M', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3,3', 'batch_size': 128, 'eval_batch_size': 20, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt', 'rank': 0}
+2025-07-22 18:05:44,946 - root - INFO - Generating data for ML1M dataset
+2025-07-22 18:05:44,946 - root - INFO - Get prompt template from prompt.txt
+2025-07-22 18:05:44,946 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-07-22 18:05:44,947 - root - INFO - Required info: ['target', 'history', 'user_id', 'dataset']
+2025-07-22 18:05:45,071 - root - INFO - Reindex data with sequential indexing method
+2025-07-22 18:05:45,314 - root - INFO - loading training data
+2025-07-22 18:05:49,674 - root - INFO - Getting prompt information
+2025-07-22 18:06:16,890 - root - INFO - Input: Here is the purchase history of ML1M user_1 : ML1M item item_1015 , item_1016 , item_1017 , item_1018 , item_1019 , item_1020 , item_1021 , item_1022 , item_1023 , item_1024 , item_1025 , item_1026 , item_1027 , item_1028 , item_1029 , item_1030 , item_1031 , item_1032 , item_1033 , item_1034 . I wonder what is the next recommended item for the user . , Output: ML1M item_1035 
+2025-07-22 18:06:17,176 - root - INFO - Use t5-small backbone model
+2025-07-22 18:06:21,797 - root - INFO - Random initialize number related tokens
+2025-07-22 18:06:23,699 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-22 18:06:25,441 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-22 18:06:25,700 - root - INFO - testing ML1M dataset on sequential task
+2025-07-22 18:14:01,434 - root - INFO - hit@5: 0.17102649006622517
+2025-07-22 18:14:01,435 - root - INFO - hit@10: 0.2551324503311258
+2025-07-22 18:14:01,435 - root - INFO - ndcg@5: 0.1143776977019561
+2025-07-22 18:14:01,435 - root - INFO - ndcg@10: 0.14145483274981746
+2025-07-22 18:14:01,436 - root - INFO - Average Inference Latency: 73.2980 ms per sample
+2025-07-22 18:14:01,437 - root - INFO - testing ML1M dataset on straightforward task
+2025-07-23 05:10:10,951 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential,straightforward', 'datasets': 'ML1M', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3,3', 'batch_size': 128, 'eval_batch_size': 20, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt', 'rank': 0}
+2025-07-23 05:10:11,298 - root - INFO - Generating data for ML1M dataset
+2025-07-23 05:10:11,298 - root - INFO - Get prompt template from prompt.txt
+2025-07-23 05:10:11,310 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-07-23 05:10:11,311 - root - INFO - Required info: ['user_id', 'history', 'dataset', 'target']
+2025-07-23 05:10:11,401 - root - INFO - Reindex data with sequential indexing method
+2025-07-23 05:10:11,670 - root - INFO - loading training data
+2025-07-23 05:10:16,577 - root - INFO - Getting prompt information
+2025-07-23 05:10:41,767 - root - INFO - Input: Here is the purchase history of ML1M user_1 : ML1M item item_1015 , item_1016 , item_1017 , item_1018 , item_1019 , item_1020 , item_1021 , item_1022 , item_1023 , item_1024 , item_1025 , item_1026 , item_1027 , item_1028 , item_1029 , item_1030 , item_1031 , item_1032 , item_1033 , item_1034 . I wonder what is the next recommended item for the user . , Output: ML1M item_1035 
+2025-07-23 05:10:42,022 - root - INFO - Use t5-small backbone model
+2025-07-23 05:10:47,355 - root - INFO - Random initialize number related tokens
+2025-07-23 05:10:49,164 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-23 05:10:50,290 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-07-23 05:10:50,482 - root - INFO - testing ML1M dataset on sequential task
+2025-07-23 05:18:31,462 - root - INFO - hit@5: 0.17102649006622517
+2025-07-23 05:18:31,462 - root - INFO - hit@10: 0.2551324503311258
+2025-07-23 05:18:31,463 - root - INFO - ndcg@5: 0.1143776977019561
+2025-07-23 05:18:31,463 - root - INFO - ndcg@10: 0.14145483274981746
+2025-07-23 05:18:31,464 - root - INFO - Average Inference Latency: 74.2568 ms per sample
+2025-07-23 05:18:31,464 - root - INFO - testing ML1M dataset on straightforward task
+2025-07-23 05:26:24,656 - root - INFO - hit@5: 0.009602649006622516
+2025-07-23 05:26:24,656 - root - INFO - hit@10: 0.02152317880794702
+2025-07-23 05:26:24,657 - root - INFO - ndcg@5: 0.006033923247516469
+2025-07-23 05:26:24,657 - root - INFO - ndcg@10: 0.009842200068759861
+2025-07-23 05:26:24,658 - root - INFO - Average Inference Latency: 69.9300 ms per sample

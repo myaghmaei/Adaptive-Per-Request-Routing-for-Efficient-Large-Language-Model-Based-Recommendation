@@ -1,0 +1,19 @@
+2025-10-29 15:10:57,742 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/BookCrossing/1_1_1_1_20_1991_BookCrossing_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential', 'datasets': 'BookCrossing', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3', 'batch_size': 128, 'eval_batch_size': 20, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_BookCrossing_sequential_t5-small_sequential_0.001_10_128_3_mpt', 'rank': 0}
+2025-10-29 15:10:58,165 - root - INFO - Generating data for BookCrossing dataset
+2025-10-29 15:10:58,165 - root - INFO - Get prompt template from prompt.txt
+2025-10-29 15:10:58,174 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-10-29 15:10:58,175 - root - INFO - Required info: ['target', 'history', 'user_id', 'dataset']
+2025-10-29 15:10:58,190 - root - INFO - Reindex data with sequential indexing method
+2025-10-29 15:10:58,235 - root - INFO - loading training data
+2025-10-29 15:10:58,508 - root - INFO - Getting prompt information
+2025-10-29 15:10:59,616 - root - INFO - Input: Here is the purchase history of BookCrossing user_5 : BookCrossing item item_1024 , item_1025 , item_1026 , item_1027 , item_1028 , item_1029 , item_1030 , item_1031 , item_1032 , item_1033 , item_1034 , item_1035 , item_1036 , item_1037 , item_1013 . I wonder what is the next recommended item for the user . , Output: BookCrossing item_1038 
+2025-10-29 15:10:59,885 - root - INFO - Use t5-small backbone model
+2025-10-29 15:11:04,073 - root - INFO - Random initialize number related tokens
+2025-10-29 15:11:05,663 - root - INFO - Load model from model/BookCrossing/1_1_1_1_20_1991_BookCrossing_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-10-29 15:11:05,934 - root - INFO - Load model from model/BookCrossing/1_1_1_1_20_1991_BookCrossing_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-10-29 15:11:06,096 - root - INFO - testing BookCrossing dataset on sequential task
+2025-10-29 15:19:21,787 - root - INFO - hit@5: 0.003701067615658363
+2025-10-29 15:19:21,787 - root - INFO - hit@10: 0.006263345195729538
+2025-10-29 15:19:21,787 - root - INFO - ndcg@5: 0.0026450871420204045
+2025-10-29 15:19:21,787 - root - INFO - ndcg@10: 0.0034659461186901308
+2025-10-29 15:19:21,787 - root - INFO - Average Inference Latency: 68.8370 ms per sample

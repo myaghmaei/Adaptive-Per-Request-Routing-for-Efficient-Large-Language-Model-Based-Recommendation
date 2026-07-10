@@ -1,0 +1,57 @@
+2025-10-23 21:26:43,058 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential', 'datasets': 'Video_Games', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3', 'batch_size': 128, 'eval_batch_size': 1, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_Video_Games_sequential_t5-small_sequential_0.001_10_128_3_mpt', 'rank': 0}
+2025-10-23 21:26:43,462 - root - INFO - Generating data for Video_Games dataset
+2025-10-23 21:26:43,463 - root - INFO - Get prompt template from prompt.txt
+2025-10-23 21:26:43,476 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-10-23 21:26:43,476 - root - INFO - Required info: ['dataset', 'user_id', 'target', 'history']
+2025-10-23 21:30:50,890 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential', 'datasets': 'Video_Games', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3', 'batch_size': 128, 'eval_batch_size': 1, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_Video_Games_sequential_t5-small_sequential_0.001_10_128_3_mpt', 'rank': 0}
+2025-10-23 21:30:51,296 - root - INFO - Generating data for Video_Games dataset
+2025-10-23 21:30:51,296 - root - INFO - Get prompt template from prompt.txt
+2025-10-23 21:30:51,298 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-10-23 21:30:51,298 - root - INFO - Required info: ['target', 'dataset', 'history', 'user_id']
+2025-10-23 21:30:51,479 - root - INFO - Reindex data with sequential indexing method
+2025-10-23 21:30:52,101 - root - INFO - loading training data
+2025-10-23 21:30:53,008 - root - INFO - Getting prompt information
+2025-10-23 21:30:58,888 - root - INFO - Input: Here is the purchase history of Video_Games user_7 : Video_Games item item_1039 . I wonder what is the next recommended item for the user . , Output: Video_Games item_1040 
+2025-10-23 21:30:59,193 - root - INFO - Use t5-small backbone model
+2025-10-23 21:31:05,770 - root - INFO - Random initialize number related tokens
+2025-10-23 21:31:07,917 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-10-23 21:31:10,514 - root - INFO - Load model from model/ML1M/1_1_1_1_20_1991_ML1M_sequential,straightforward_t5-small_sequential_0.001_10_128_3,3_mpt.pt
+2025-10-23 21:31:10,780 - root - INFO - testing Video_Games dataset on sequential task
+2025-10-24 01:02:54,508 - root - INFO - hit@5: 0.001487015813143769
+2025-10-24 01:02:54,509 - root - INFO - hit@10: 0.0031916436965036994
+2025-10-24 01:02:54,510 - root - INFO - ndcg@5: 0.0008568159150967681
+2025-10-24 01:02:54,510 - root - INFO - ndcg@10: 0.0014054289802512133
+2025-10-24 01:02:54,510 - root - INFO - Average Inference Latency: 226.9579 ms per sample
+2025-10-24 01:04:38,111 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/Video_Games/1_1_1_1_20_2001_Video_Games_sequential,straightforward_t5-small_sequential_0.001_10_512_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential', 'datasets': 'Video_Games', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3', 'batch_size': 128, 'eval_batch_size': 1, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_Video_Games_sequential_t5-small_sequential_0.001_10_128_3_mpt', 'rank': 0}
+2025-10-24 01:04:38,496 - root - INFO - Generating data for Video_Games dataset
+2025-10-24 01:04:38,497 - root - INFO - Get prompt template from prompt.txt
+2025-10-24 01:04:38,498 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-10-24 01:04:38,498 - root - INFO - Required info: ['dataset', 'user_id', 'target', 'history']
+2025-10-24 01:04:38,644 - root - INFO - Reindex data with sequential indexing method
+2025-10-24 01:04:38,902 - root - INFO - loading training data
+2025-10-24 01:04:39,589 - root - INFO - Getting prompt information
+2025-10-24 01:04:44,133 - root - INFO - Input: Here is the purchase history of Video_Games user_7 : Video_Games item item_1039 . I wonder what is the next recommended item for the user . , Output: Video_Games item_1040 
+2025-10-24 01:04:44,408 - root - INFO - Use t5-small backbone model
+2025-10-24 01:04:48,653 - root - INFO - Random initialize number related tokens
+2025-10-24 01:04:50,195 - root - INFO - Load model from model/Video_Games/1_1_1_1_20_2001_Video_Games_sequential,straightforward_t5-small_sequential_0.001_10_512_3,3_mpt.pt
+2025-10-24 01:04:51,165 - root - INFO - Load model from model/Video_Games/1_1_1_1_20_2001_Video_Games_sequential,straightforward_t5-small_sequential_0.001_10_512_3,3_mpt.pt
+2025-10-24 01:04:51,331 - root - INFO - testing Video_Games dataset on sequential task
+2025-10-24 04:53:10,961 - root - INFO - hit@5: 0.06635354707674453
+2025-10-24 04:53:10,962 - root - INFO - hit@10: 0.07685332946467431
+2025-10-24 04:53:10,962 - root - INFO - ndcg@5: 0.05942129820915062
+2025-10-24 04:53:10,962 - root - INFO - ndcg@10: 0.06280882588104077
+2025-10-24 04:53:10,962 - root - INFO - Average Inference Latency: 245.0090 ms per sample
+2025-10-25 00:04:13,791 - root - INFO - {'seed': 2023, 'model_dir': 'model', 'checkpoint_dir': 'checkpoint', 'model_name': 'model.pt', 'log_dir': 'log', 'distributed': 0, 'gpu': '0', 'master_addr': 'localhost', 'master_port': '1991', 'logging_level': 20, 'model_path': 'model/Video_Games/1_1_1_1_20_2001_Video_Games_sequential,straightforward_t5-small_sequential_0.001_10_512_3,3_mpt.pt', 'data_path': 'data', 'item_indexing': 'sequential', 'tasks': 'sequential', 'datasets': 'Video_Games', 'prompt_file': 'prompt.txt', 'sequential_order': 'original', 'collaborative_token_size': 200, 'collaborative_cluster': 20, 'collaborative_last_token': 'sequential', 'collaborative_float32': 0, 'collaborative_sparse': 0, 'max_his': 20, 'his_prefix': 1, 'his_sep': ' , ', 'skip_empty_his': 1, 'valid_prompt': 'seen:0', 'valid_prompt_sample': 1, 'valid_sample_num': '3,3', 'test_prompt': 'seen:0', 'sample_prompt': 1, 'sample_num': '3', 'batch_size': 128, 'eval_batch_size': 20, 'dist_sampler': 0, 'optim': 'AdamW', 'epochs': 10, 'lr': 0.001, 'clip': 1, 'logging_step': 100, 'warmup_prop': 0.05, 'gradient_accumulation_steps': 1, 'weight_decay': 0.01, 'adam_eps': 1e-06, 'dropout': 0.1, 'alpha': 2, 'train': 0, 'backbone': 't5-small', 'metrics': 'hit@5,hit@10,ndcg@5,ndcg@10', 'load': 1, 'random_initialize': 1, 'test_epoch': 1, 'valid_select': 0, 'test_before_train': 1, 'test_filtered': 0, 'test_filtered_batch': 1, 'log_name': '0_1_1_1_20_1991_Video_Games_sequential_t5-small_sequential_0.001_10_128_3_mpt', 'rank': 0}
+2025-10-25 00:04:14,226 - root - INFO - Generating data for Video_Games dataset
+2025-10-25 00:04:14,226 - root - INFO - Get prompt template from prompt.txt
+2025-10-25 00:04:14,235 - root - INFO - Considering {dataset} user_{user_id} has interacted with {dataset} items {history} . What is the next recommendation for the user ?
+2025-10-25 00:04:14,235 - root - INFO - Required info: ['user_id', 'history', 'target', 'dataset']
+2025-10-25 00:04:14,375 - root - INFO - Reindex data with sequential indexing method
+2025-10-25 00:04:14,637 - root - INFO - loading training data
+2025-10-25 00:04:15,359 - root - INFO - Getting prompt information
+2025-10-25 00:04:19,048 - root - INFO - Input: Here is the purchase history of Video_Games user_7 : Video_Games item item_1039 . I wonder what is the next recommended item for the user . , Output: Video_Games item_1040 
+2025-10-25 00:04:19,348 - root - INFO - Use t5-small backbone model
+2025-10-25 00:04:24,195 - root - INFO - Random initialize number related tokens
+2025-10-25 00:04:25,883 - root - INFO - Load model from model/Video_Games/1_1_1_1_20_2001_Video_Games_sequential,straightforward_t5-small_sequential_0.001_10_512_3,3_mpt.pt
+2025-10-25 00:04:27,313 - root - INFO - Load model from model/Video_Games/1_1_1_1_20_2001_Video_Games_sequential,straightforward_t5-small_sequential_0.001_10_512_3,3_mpt.pt
+2025-10-25 00:04:27,539 - root - INFO - testing Video_Games dataset on sequential task
